@@ -1,0 +1,188 @@
+@keyframes show{0%{opacity:.45;transform:translateY(4px)}to{opacity:1;transform:none}}@font-face{font-family:"DM Sans";src:url(assets/sans.woff2)format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:Jersey;src:url(assets/jersey.woff2)format("woff2");font-weight:400;font-display:swap}:root{color-scheme:dark;--night:#070c15;--ink:#040910;--paper:#fff5db;--muted:#bbcad8;--mint:#66f5b5;--line:#213040;--wrap:min(88%,1232px);--mono:Consolas,'Courier New',monospace}*{box-sizing:border-box}[hidden]{display:none!important}body,figure,h1,h2,p,ul{margin:0}body{font:500 16px/1.5"DM Sans",sans-serif;color:var(--paper);background:var(--night);min-height:100vh;min-height:100svh}a,button{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button{border:0;background:0 0;padding:0}a{text-decoration:none}img,svg{display:block;flex:none}a,button,img{user-select:none;-webkit-user-drag:none}a,button{transition:color .16s,background-color .16s,transform .16s,box-shadow .16s}:focus-visible{outline:3px solid #fff0ae;outline-offset:4px}main:focus{outline:0}.skip{position:fixed;left:20px;top:-100px;background:var(--paper);padding:10px;color:#030a12;z-index:10}.skip:focus{top:12px}.night,.sr{position:absolute}.sr{clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}h1,header{position:relative}.sr,header{overflow:hidden}header{isolation:isolate;display:grid;place-items:center;height:clamp(212px,min(20vw,30svh),350px);background:#000419}.night{inset:-16%0-20%;background:center/100% 100%no-repeat url(assets/midnight.webp);pointer-events:none}h1{width:clamp(370px,min(36vw,54svh),625px);mix-blend-mode:lighten;transform:translateY(-4%);line-height:0}h1 img{width:100%;height:auto}nav{background:#0a111d;box-shadow:0 1px 0#233044,inset 0 1px #274152}.game-links{width:var(--wrap);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);max-width:1090px}.game-links a{position:relative;display:flex;align-items:center;justify-content:center;min-height:clamp(72px,5.65vw,88px);gap:14px;padding:9px 0;font-size:clamp(17px,1.32vw,21px);font-weight:700;letter-spacing:-.025em;color:#c4d0dd}.game-links a::after{content:"";position:absolute;bottom:-1px;left:5%;right:5%;height:3px;background:var(--mint);opacity:0}.game-links a[aria-selected=true]{color:var(--mint);background:linear-gradient(to top,rgba(64,255,190,.085),transparent 95%)}.game-links a[aria-selected=true]::after{opacity:1;box-shadow:0 0 16px #46ffb547}.game-links a:focus-visible{outline-offset:-5px}.game-links img{width:48px;height:36px;object-fit:contain;filter:drop-shadow(0 2px 0#040810)}.library,footer{width:var(--wrap);margin-inline:auto}.library{padding:clamp(36px,3.35vw,64px)0 clamp(34px,4vw,72px)}.game{display:grid;grid-template-columns:60% minmax(0,1fr);gap:5.4%;align-items:start;--accent:var(--mint);scroll-margin-top:470px}.game:not([hidden]){animation:show .25s ease-out both}.game:not([hidden])+.game:not([hidden]){margin-top:5em}.game.cabin{--accent:#70e1ff}.game.truck{--accent:#ffc077}.info{align-self:center;padding-bottom:clamp(16px,3vw,50px)}.counter,.index,.status{font-family:var(--mono);font-weight:700;font-variant-numeric:tabular-nums}.status{display:inline-flex;align-items:center;gap:12px;color:var(--accent);font-size:14px;letter-spacing:.13em;line-height:1.4;text-transform:uppercase}.status:before{content:"";display:block;width:9px;height:9px;background:currentColor;box-shadow:0 0 14px color-mix(in srgb,currentColor 50%,transparent)}.info h2{font:400 clamp(68px,6.45vw,101px)/.87 Jersey,Impact,sans-serif;letter-spacing:-.014em;color:var(--paper);margin:13px 0 17px;text-wrap:balance}.cabin h2{font-size:clamp(62px,5.2vw,81px)}.truck h2{font-size:clamp(58px,5vw,76px);line-height:.83}.pitch{color:#c4d0df;line-height:1.52;font-size:clamp(17px,1.39vw,21px);font-weight:450;letter-spacing:-.01em;max-width:38ch;text-wrap:pretty}.spec{flex-wrap:wrap;gap:0;margin:24px 0 34px;list-style:none;padding:0;color:#e2eaf4;font-weight:600;font-size:16px}.actions,.actions a,.actions button,.spec,.spec li{display:flex;align-items:center}.spec li{gap:10px;line-height:1.2}.spec li+li{border-left:1px solid #394557;margin-left:20px;padding-left:20px}.spec svg{color:#94a6bb;width:20px;height:20px}.spec li:nth-child(2) svg{width:18px}.actions{gap:clamp(15px,2vw,32px);flex-wrap:wrap}.actions .more,.actions .primary{font-size:16px;line-height:1.25;justify-content:center}.actions .primary{font-weight:750}.actions .more{gap:10px}.actions .primary{padding:0 23px;min-height:53px;gap:18px;letter-spacing:-.014em;background:var(--mint);color:#041913;border-radius:5px;box-shadow:0 3px #249b79}.primary svg{width:20px;height:20px;stroke-width:2.3}.actions .more{min-height:46px;font-weight:650;color:#e9eef5;letter-spacing:-.02em}.more svg{color:var(--mint);width:23px;height:23px}.note{font-size:14px;color:#aabaca;line-height:1.45;margin-top:23px}.gallery,.stage{width:100%;position:relative}.gallery{min-width:0}.stage{display:block;aspect-ratio:16/9;overflow:hidden;isolation:isolate;border-radius:9px;box-shadow:0 8px 36px #01050a70;cursor:zoom-in;background:#091424}.stage:after,.thumb:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #d4e3ff36;border-radius:inherit;pointer-events:none}.stage img,.thumb img{height:100%;width:100%;object-fit:cover}.scene,.thumb img{position:absolute;inset:0}.screen,.stage{touch-action:pan-y pinch-zoom}.counter,.expand{position:absolute;bottom:15px;background:#020713d9;border-radius:5px;display:flex;align-items:center;justify-content:center;z-index:1;color:#fff}.counter{left:15px;gap:6px;font-size:13px;letter-spacing:.015em;min-height:29px;padding:0 10px}.counter span{color:#96a3b1}.expand{right:15px;width:39px;height:39px}.strip{display:flex;align-items:stretch;gap:14px;margin-top:17px}.previews{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;flex:1}.thumb{position:relative;aspect-ratio:1.62;min-width:0;border-radius:4px;background:#101b27}.thumb img{border-radius:inherit;opacity:.68;transition:opacity .16s}.thumb[aria-pressed=true]{box-shadow:0 0 0 2px var(--night),0 0 0 4px var(--mint)}.thumb[aria-pressed=true] img{opacity:1}.thumb[aria-pressed=true]:focus-visible{outline-offset:6px}.next,.prev{width:41px}.close,.next,.prev{display:grid;place-items:center;color:#e4eaf2;border-radius:5px;border:1px solid #2a3b4d;background:#101a28;min-height:44px}.controls svg,.strip svg{width:23px;height:23px;stroke-width:2.25}footer{display:flex;align-items:center;justify-content:center;gap:12px;padding-bottom:28px;color:#97aabc}footer .line{height:1px;background:var(--line);flex:1}footer img{margin-left:14px;opacity:.83}footer small{font-weight:550;letter-spacing:.015em;margin-right:14px}html:has(dialog[open]){overflow:hidden}dialog{position:fixed;inset:0;padding:0;border:0;background:0 0;color:var(--paper);width:min(94vw,1720px);max-width:none;max-height:none;overflow:visible}dialog::backdrop{background:rgba(2,6,13,.97)}.viewer{display:flex;flex-direction:column;gap:14px;max-height:96dvh;max-height:min(96dvh,1250px)}.topline{justify-content:space-between}.controls,.topline{display:flex;align-items:center;gap:18px}.topline h2{font:400 40px/.9 Jersey,sans-serif}.screen{min-height:0;position:relative;display:grid;place-items:center}.full{object-fit:contain;display:block;width:100%;height:auto;max-height:calc(96dvh - 130px)}.controls{align-self:center;justify-content:center;width:min(100%,590px)}.close,.controls button{width:46px;flex:none}.caption{display:flex;align-items:center;justify-content:center;flex:1;gap:18px}.index{color:var(--mint);font-size:14px}.caption strong{font-weight:600}@media (hover:hover){.game-links a:hover{color:var(--mint);background-color:#11222b}.primary:hover{background:#91ffca;transform:translateY(-2px)}.actions .more:hover{color:var(--mint)}.close:hover,.next:hover,.prev:hover,.stage:hover .expand{background:var(--mint);border-color:var(--mint);color:#051d1a}.thumb:hover img{opacity:1}}.actions a:active,button:active{transform:translateY(1px)}@media (min-width:1850px){.night{background-size:1850px 100%;mask-image:linear-gradient(to right,transparent,#000 15%,#000 85%,transparent);max-width:1850px;margin:auto}}@media (min-width:1000px) and (max-height:820px){header{height:clamp(165px,26svh,218px)}h1{width:clamp(310px,48svh,401px)}.game-links a{min-height:68px}.library{padding-block:32px 40px}:root{--wrap:min(90%,clamp(1000px,145svh,1210px))}.actions .primary{padding-inline:18px;gap:11px;font-size:15px}.actions{gap:18px}.actions .more{font-size:15px}.info h2{font-size:clamp(68px,6.45vw,85px)}.cabin h2,.truck h2{font-size:clamp(62px,5.2vw,68px)}.pitch{font-size:clamp(17px,1.39vw,19px)}}@media (max-width:1200px){:root{--wrap:91%}.game{grid-template-columns:59% 1fr;gap:4.5%}.previews,.strip{gap:10px}.actions .primary{padding:0 18px;gap:11px;min-height:49px;font-size:15px}.actions .more{font-size:15px;gap:7px}.actions{gap:18px}.info{padding-bottom:20px}.spec{margin:20px 0 26px}.info h2{margin:10px 0 14px}.truck h2{font-size:58px}}@media (max-width:1010px){.game{grid-template-columns:56% 1fr}.game-links a{gap:10px;font-size:16px}.game-links img{width:40px}.strip .next,.strip .prev{min-height:39px;width:32px}.info{padding-bottom:0}.spec{font-size:14px;margin:16px 0 20px}.status{font-size:13px}.pitch{font-size:16px}.info h2{font-size:63px}.cabin h2,.truck h2{font-size:53px}.actions .more,.actions .primary{font-size:14px}.actions .primary{padding:0 14px}.actions{gap:15px}.note{margin-top:16px}.previews{gap:9px}}@media (max-width:830px){:root{--wrap:min(91%,650px)}header{height:clamp(177px,28vw,220px)}h1{width:clamp(305px,51vw,380px)}.night{inset:-6% -5% -9%}.game-links{width:100%}.game-links a{min-height:79px;gap:4px;font-size:15px;padding:11px 0;line-height:1.2}.game-links a::after{left:0;right:0}.game-links img{width:41px;height:30px}.library{padding:28px 0 36px}.game,.game-links a{flex-direction:column}.game{display:flex;gap:30px}.strip{margin-top:14px;gap:12px}.strip .next,.strip .prev{width:40px}.info{width:100%}.status{font-size:13px}.info h2{font-size:clamp(58px,11.8vw,76px);margin:7px 0 13px}.truck h2{font-size:clamp(40px,12.45vw,64px)}.pitch{font-size:18px;max-width:46ch}.spec{font-size:16px;margin:20px 0 26px}.actions{gap:24px}.actions .more,.actions .primary{font-size:16px}.actions .primary{padding:0 20px}}@media (max-width:570px){header{height:clamp(150px,40vw,203px)}h1{width:68%;transform:translateY(-16%)}.night{inset:auto -11% -10%;height:95%;mask-image:linear-gradient(transparent,#000 30%)}.game-links a{font-size:clamp(12px,3.2vw,15px);gap:6px;text-align:center;padding:10px 5px;justify-content:flex-start}.game-links img{width:40px;height:28px}.game-links span{flex:1;display:grid;place-items:center;text-wrap:balance}.game-links a::after{height:3px}.library{padding-top:21px}.stage{border-radius:6px}.expand{bottom:9px;right:9px;width:32px;height:32px}.expand svg{width:19px;height:19px}.counter{font-size:11px;padding:0 8px;bottom:9px;left:9px;min-height:25px}.game{gap:25px}.previews,.strip{gap:8px}.thumb{aspect-ratio:1.2}.strip .next,.strip .prev{min-height:37px;width:32px;background:0 0;border:0}.strip{margin-inline:-7px}.thumb[aria-pressed=true]{box-shadow:0 0 0 1px var(--night),0 0 0 3px var(--mint)}.pitch{font-size:17px}.actions .more,.actions .primary,.spec{font-size:15px}.actions{gap:18px}.actions .primary{padding-inline:16px}.caption{gap:2px;text-align:center;line-height:1.25;flex-direction:column}.caption strong{font-size:14px}.index{font-size:13px}.topline h2{font-size:30px}.viewer{gap:10px}.controls{gap:6px}}@media (max-width:382px){.actions{gap:12px}.actions .more,.actions .primary{font-size:14px;gap:8px}.actions .primary{padding:0 12px}.actions .more svg{width:19px}.previews,.spec li,.strip{gap:7px}.strip .next,.strip .prev{width:28px}.spec li+li{margin-left:15px;padding-left:15px}}@media (max-width:340px){.actions{gap:10px}.actions .more,.actions .primary{font-size:13px;gap:6px}.actions .primary{padding-inline:10px}.actions .primary svg{width:17px}}@media (max-height:520px) and (orientation:landscape){.viewer{gap:4px}.topline h2{font-size:27px;clip-path:inset(50%);overflow:hidden;width:1px;height:1px}.topline{position:absolute;right:0;top:0;z-index:1}.screen{width:84%;margin:auto}.full{max-height:calc(96dvh - 52px)}.controls{width:100%;justify-content:space-between}.controls button{position:absolute;top:45%}.controls .prev{left:0}.controls .next{right:0}}@media (prefers-reduced-motion:reduce){*,::after,::before{animation:none!important;transition:none!important}}
+/*! Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
