@@ -1,0 +1,1 @@
+const e=Array.from(document.querySelectorAll(".poster"));if("file:"===location.protocol)for(const t of e)t.href+="index.html";document.addEventListener("keydown",t=>{const o=e.indexOf(t.target);if(o<0||t.altKey||t.ctrlKey||t.metaKey)return;const r={ArrowLeft:-1,ArrowRight:1,ArrowUp:-1,ArrowDown:1}[t.key];r&&(t.preventDefault(),e[(o+r+e.length)%e.length].focus())});
