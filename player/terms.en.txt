@@ -1,0 +1,53 @@
+Game testing agreement
+JP-1.0 · Jackpine Games · Ontario, Canada
+Operator · the developer of the game named in your launcher
+
+Which game does this cover?
+
+This agreement covers only the game named in the launcher when you agree. Each game needs its own decision. Jackpine Games is the studio name.
+
+Shark’s Due
+The Windows playtest uses fictional chips. They have no cash value. Do not arrange real-money wagers.
+
+Muskoka Valley
+The public Windows open alpha is for solo play. It does not grant access to private multiplayer sessions.
+
+Axle & Atlas
+See the privacy notice before using rankings, convoy or voice.
+
+Your choice
+
+Read and save these terms and the game’s privacy notice before deciding. In Québec, we provide the French version of these documents first. You can expressly choose English after receiving the French version. Language choice is separate from accepting the terms.
+
+Only agree if you can legally make this agreement. If you are a minor, review it with a parent or legal guardian. Where their agreement is required, they must be able to agree on your behalf. Otherwise, decline and exit. The launcher does not ask for your birth date.
+
+To agree, tick the empty acceptance box and confirm. You may decline and exit. Downloading a file, reading the notice or playing an earlier build does not count as acceptance. Agreement to these terms does not authorize optional data collection.
+
+What you may do
+
+You get a personal, non-exclusive licence to install and use this test build and its updates for non-commercial testing. The game and its contents remain the property of their respective owners. Third-party and open-source components keep their own licences.
+
+Please give honest feedback. Send only material you can share. Leave out passwords, private codes and other players’ personal information. You may report bugs, safety issues or legal concerns in good faith. You decide whether to email a report.
+
+Fair play and limits
+
+Do not republish the build or its source, sell access, cheat, impersonate others, disrupt services or access other people’s accounts or files. Without permission, do not tamper with protections, reverse engineer, decompile or extract source code.
+
+These limits respect applicable law, including exceptions for interoperability when their conditions are met. They do not restrict conduct permitted by another applicable licence, authorized research, lawful reporting or rights you cannot waive.
+
+Local checks
+
+Before Play, the launcher checks game files on this PC. If a file differs, it may block Play or offer repair. A difference alone does not establish cheating. The launcher does not send the result or automatically report you.
+
+Test builds can change
+
+Bugs, updates or the end of a test may interrupt access or make saves unusable. Back up important saves before updating. You can stop testing at any time. For a breach, the operator may suspend access or end this licence, subject to applicable law. If the licence ends, stop using the test build.
+
+Only remedies available under applicable law may be sought. No automatic fine or liability applies under these terms. You keep all mandatory consumer protections, including any that apply in Québec, and your right to bring a complaint or seek a lawful remedy.
+
+Your local record
+
+The launcher saves the game, agreement version and content identifier, chosen language and UTC time under your Windows profile. It uses this record to remember your decision for this game. It does not send the record to the studio. A local record alone cannot establish who agreed. Changed terms require a new decision.
+
+Questions
+You can reach the operator through the contact in the game’s privacy notice.

@@ -1,0 +1,47 @@
+Privacy notice · Axle & Atlas
+JP-1.0 · Jackpine Games · Ontario, Canada
+Operator · the developer of the game named in your launcher
+
+Before a run
+
+In open alpha 0.11.2, solo results stay local by default. Leaderboards start on This PC. If you turn on Solo ranking at Base camp, the game can sign you in to Unity and automatically submit subsequent eligible solo runs from Gate 01. Turn it off there before another run to stop future submissions. This alpha does not submit team runs. Earlier builds such as 0.11.1 could submit eligible solo results automatically without this setting.
+
+World and Friends boards, profile actions and online sessions can also sign you in. Online sign-in requires starting through the alpha launcher after agreement. No email is needed, but Unity can link sessions using installation and player IDs, authentication data, IP address and platform information.
+
+The game keeps garage data, progress, preferences, local records, sign-in state and logs on your PC. Later starts, LAN records and earlier local saves do not automatically become ranked scores.
+
+Rankings and friends
+
+Unity Cloud Code, Cloud Save and Leaderboards handle player IDs, run tickets, route, season, difficulty, mission, rig, alias, optional flag, time, splits, distance, off-road or skipped distance and resets to validate and rank runs. Other players can see aliases, flags, rigs and records. Seasonal archives and all-time rankings may outlast a season.
+
+Use an alias and omit the optional flag if you prefer. Friends features exchange names, player codes, requests and account notices. Friends rankings can use your ID and accepted friends’ IDs to retrieve scores.
+
+Convoys and voice
+
+Unity Lobby and Relay connect online groups. Unity and participants process relevant membership, invite, route, vehicle and team activity. LAN peers can see network addresses. Keep invites private.
+
+Vivox group voice starts off. If you enable it, Vivox handles transmitted audio and participants can hear you. Push-to-talk sends while pressed. Hands-free requires another confirmation and may resume when focus returns. Turn voice off to stop transmission. Other participants may capture what they hear.
+
+Diagnostics
+
+Game analytics and cloud crash reporting are disabled in project settings. Unity services may still process service logs, device and connection information.
+
+Launcher and websites
+
+Before Play, the launcher checks game files locally against signed release information. If a file differs, it may block Play or offer repair. It does not send the result or automatically flag you. Checking for updates and using online services are separate network activities.
+
+For updates, GitHub and its content delivery providers receive your IP address, the requested file, time and technical details such as launcher version. Your browser opens the game site and any external links you choose. GitHub Pages logs IP addresses for security. The studio site hosts its own artwork, fonts and on-demand video. It has no separate tracking or analytics scripts.
+
+The launcher keeps a local record in your Windows profile of the game, agreement version, content identifier, language and time in UTC. It uses this to remember your decision. The launcher does not upload that record. Agreeing to the test terms does not give permission for optional data uses.
+
+Retention and choices
+
+Local files can remain after uninstalling. Back up saves before deleting files. Removing the local record may prompt you again. Deleting local files does not erase information already held online. Providers may process information outside Canada. Retention depends on the service, its purposes and legal obligations. See the policies below.
+
+Questions, access and complaints
+
+Email Ian_Cunningham@live.com to ask what is held, request access or correction, ask about deletion or withdrawal of consent where applicable, or make a complaint. If you choose to email a report, the developer receives your email address, message and anything you attach to respond and follow up. They should keep it only as long as needed for that purpose and legal obligations. Include the game and a way to reply. Do not send passwords or session tokens. You can also contact the privacy regulator responsible for your location.
+
+Service policies
+GitHub · https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+Unity · https://unity.com/legal/privacy-policy

@@ -1,0 +1,37 @@
+Privacy notice · Shark’s Due
+JP-1.0 · Jackpine Games · Ontario, Canada
+Operator · the developer of the game named in your launcher
+
+Playing alone or with others
+
+Practice has no game sign-in step. On your PC the game can keep your nickname, appearance, cosmetic progress, last LAN address, settings, sign-in session, F12 captures and game or crash logs.
+
+A local network game connects players directly to the host. Each endpoint can see the other’s network address. This LAN transport is not configured for encryption. Play on a network you trust.
+
+Hosting or joining online can create or reuse a Unity sign-in without asking for an email address. Unity Authentication and Relay can process IP addresses, installation and player identifiers, session tokens, room allocations, join codes and relayed gameplay to connect the group. These identifiers can link sessions to the same player.
+
+The host processes movements and actions. Participants see nicknames, appearances, match identifiers and shared game activity. Use a nickname you are comfortable sharing. Keep join codes within your group.
+
+Diagnostics
+
+The project disables dedicated analytics, advertising and cloud crash reporting. The engine or online services can still process technical or service information. Practice avoids the online match services.
+
+Launcher and websites
+
+Before Play, the launcher checks game files locally against signed release information. If a file differs, it may block Play or offer repair. It does not send the result or automatically flag you. Checking for updates and using online services are separate network activities.
+
+For updates, GitHub and its content delivery providers receive your IP address, the requested file, time and technical details such as launcher version. Your browser opens the game site and any external links you choose. GitHub Pages logs IP addresses for security. The studio site hosts its own artwork, fonts and on-demand video. It has no separate tracking or analytics scripts.
+
+The launcher keeps a local record in your Windows profile of the game, agreement version, content identifier, language and time in UTC. It uses this to remember your decision. The launcher does not upload that record. Agreeing to the test terms does not give permission for optional data uses.
+
+Retention and choices
+
+Local files can remain after uninstalling. Back up saves before deleting files. Removing the local record may prompt you again. Deleting local files does not erase information already held online. Providers may process information outside Canada. Retention depends on the service, its purposes and legal obligations. See the policies below.
+
+Questions, access and complaints
+
+Email Ian_Cunningham@live.com to ask what is held, request access or correction, ask about deletion or withdrawal of consent where applicable, or make a complaint. If you choose to email a report, the developer receives your email address, message and anything you attach to respond and follow up. They should keep it only as long as needed for that purpose and legal obligations. Include the game and a way to reply. Do not send passwords or session tokens. You can also contact the privacy regulator responsible for your location.
+
+Service policies
+GitHub · https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+Unity · https://unity.com/legal/privacy-policy

@@ -1,0 +1,35 @@
+Avis de confidentialité · Muskoka Valley
+JP-1.0 · Jackpine Games · Ontario, Canada
+Exploitant · la personne qui développe le jeu indiqué dans votre lanceur
+
+Votre monde en solo
+
+Les mondes, les sauvegardes, les réglages, la configuration du lanceur et les journaux locaux restent sur votre ordinateur. Cette version publique pour Windows se joue en solo. Elle ne comporte ni bouton multijoueur, ni justificatifs d’accès intégrés à Epic Online Services, ni inscription multijoueur automatique. Le lanceur ne transmet à GitHub ni vos mondes, ni vos identifiants de connexion, ni un identifiant de joueur pour vérifier les mises à jour.
+
+Vous pouvez jouer hors ligne dans un monde local installé. Cet avis vise la version publique. Les anciennes versions multijoueurs ou celles configurées séparément utilisent d’autres connexions et font intervenir d’autres participants.
+
+Diagnostic Unity
+
+Le réglage actuel du projet active Unity Engine Diagnostics. Selon la version distribuée et les réglages du service, le démarrage du jeu peut transmettre à Unity un identifiant d’installation et des données sur le matériel, les logiciels, la performance, les sessions, les erreurs et les plantages afin de diagnostiquer les problèmes de stabilité. Cela peut arriver en solo. Ce traitement est distinct de l’entente du lanceur et des fonctions d’analyse et de publicité désactivées.
+
+Le wiki indépendant s’ouvre dans votre navigateur. Il peut conserver sur votre appareil les articles favoris et les réglages relatifs aux divulgâcheurs. Effacer les données du site peut supprimer ces choix.
+
+Lanceur et sites Web
+
+Avant de jouer, le lanceur compare les fichiers du jeu aux renseignements de version signés sur votre ordinateur. En cas de différence, il peut bloquer le démarrage ou proposer une réparation. Il ne transmet pas le résultat et ne vous signale pas automatiquement. La recherche de mises à jour et les services en ligne utilisent séparément le réseau.
+
+Pour les mises à jour, GitHub et ses fournisseurs de diffusion reçoivent votre adresse IP, le fichier demandé, l’heure et des renseignements techniques comme la version du lanceur. Votre navigateur ouvre le site du jeu et les liens externes que vous choisissez. GitHub Pages journalise les adresses IP à des fins de sécurité. Le site du studio héberge ses illustrations, ses polices et ses vidéos sur demande. Il ne contient aucun script distinct de suivi ou d’analyse.
+
+Le lanceur conserve dans votre profil Windows un relevé local du jeu, de la version de l’entente, de l’identifiant du contenu, de la langue et de l’heure UTC pour retenir votre décision. Il ne transmet pas ce relevé. Accepter l’entente d’essai ne vaut pas consentement à des usages facultatifs de renseignements.
+
+Conservation et choix
+
+Des fichiers locaux peuvent subsister après la désinstallation. Copiez vos sauvegardes avant de supprimer des fichiers. Effacer le relevé local peut entraîner une nouvelle demande. La suppression locale n’efface pas les renseignements déjà détenus en ligne. Les fournisseurs peuvent traiter des renseignements à l’extérieur du Canada. La conservation dépend du service, de ses fins et des obligations légales. Consultez les politiques ci-dessous.
+
+Questions, accès et plaintes
+
+Écrivez à Ian_Cunningham@live.com pour savoir quels renseignements sont conservés, en demander l’accès ou la rectification, vous informer sur l’effacement ou le retrait du consentement lorsque ces droits s’appliquent, ou porter plainte. Si vous envoyez un signalement par courriel, la personne qui développe le jeu reçoit votre adresse, votre message et vos pièces jointes pour répondre et assurer le suivi. Elle ne devrait les garder que le temps nécessaire à ces fins et au respect de ses obligations légales. Précisez le jeu et un moyen de vous répondre. N’envoyez ni mots de passe ni jetons de session. Vous pouvez aussi joindre l’autorité de protection des renseignements personnels compétente pour votre région.
+
+Politiques des services
+GitHub · https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+Unity · https://unity.com/legal/privacy-policy
