@@ -1,12 +1,12 @@
 Avis de confidentialité · Muskoka Valley
-JP-1.0 · Jackpine Games · Ontario, Canada
+JP-1.1 · Jackpine Games · Ontario, Canada
 Exploitant · la personne qui développe le jeu indiqué dans votre lanceur
 
 Votre monde en solo
 
-Les mondes, les sauvegardes, les réglages, la configuration du lanceur et les journaux locaux restent sur votre ordinateur. Cette version publique pour Windows se joue en solo. Elle ne comporte ni bouton multijoueur, ni justificatifs d’accès intégrés à Epic Online Services, ni inscription multijoueur automatique. Le lanceur ne transmet à GitHub ni vos mondes, ni vos identifiants de connexion, ni un identifiant de joueur pour vérifier les mises à jour.
+Les mondes, les sauvegardes, les réglages, la configuration du lanceur et les journaux locaux restent sur votre ordinateur. Cette version pour Windows réservée aux personnes invitées se joue en solo. Elle ne comporte ni bouton multijoueur, ni justificatifs d’accès intégrés à Epic Online Services, ni inscription multijoueur automatique. Le lanceur ne transmet ni vos mondes, ni vos identifiants de connexion, ni un identifiant de joueur pour vérifier les mises à jour.
 
-Vous pouvez jouer hors ligne dans un monde local installé. Cet avis vise la version publique. Les anciennes versions multijoueurs ou celles configurées séparément utilisent d’autres connexions et font intervenir d’autres participants.
+Vous pouvez jouer hors ligne dans un monde local installé. Les anciennes versions multijoueurs ou celles configurées séparément utilisent d’autres connexions et font intervenir d’autres participants.
 
 Diagnostic Unity
 
@@ -14,11 +14,21 @@ Le réglage actuel du projet active Unity Engine Diagnostics. Selon la version d
 
 Le wiki indépendant s’ouvre dans votre navigateur. Il peut conserver sur votre appareil les articles favoris et les réglages relatifs aux divulgâcheurs. Effacer les données du site peut supprimer ces choix.
 
+Invitations et téléchargements
+
+Le service d’invitation fonctionne sur Cloudflare. Lorsque vous saisissez le code, le service le vérifie par HTTPS et utilise un témoin de session pour vous permettre de choisir un lanceur. Gardez le code hors des liens. Le formulaire transmet le code sans l’inscrire dans l’adresse Web. Cloudflare peut traiter votre adresse IP, l’heure de la demande, la ressource demandée et des renseignements sur votre navigateur ou votre lanceur pour livrer les fichiers, protéger le service et limiter les tentatives répétées. Ce traitement commence avant votre décision d’accepter ou non l’entente.
+
+Chaque fichier de lancement contient un jeton d’accès aléatoire distinct pour un seul jeu. Aucun nom, compte ou identifiant d’appareil n’est requis pour ce jeton. Après votre acceptation locale, le lanceur transmet le jeton dans l’en-tête protégé des demandes HTTPS d’installation et de mise à jour. Il n’a plus besoin du code d’invitation. Les demandes faites avec un même jeton peuvent être reliées entre elles. Ce jeton est distinct des identifiants de joueur utilisés par les services de jeu.
+
+Pour vérifier ou révoquer l’accès, le service conserve une empreinte à sens unique du jeton, le jeu, la date et l’heure de création et un numéro de référence. Il ne conserve pas le jeton original dans ce dossier. Ces renseignements peuvent être conservés tant qu’ils sont nécessaires pour gérer l’accès et prévenir les abus. Cloudflare peut conserver des données réseau et de sécurité selon ses propres politiques.
+
+Gardez votre lanceur confidentiel. Quiconque le copie peut utiliser son accès. Fermer votre session dans le navigateur ne révoque pas un lanceur téléchargé. Si vous perdez ou partagez une copie, communiquez avec la personne qui développe le jeu au sujet de la révocation sans envoyer le code ni le fichier. Révoquer un jeton bloque les nouvelles installations et mises à jour avec cette copie. Cela n’efface pas les sauvegardes locales et n’empêche pas le jeu hors ligne déjà vérifié.
+
 Lanceur et sites Web
 
 Avant de jouer, le lanceur compare les fichiers du jeu aux renseignements de version signés sur votre ordinateur. En cas de différence, il peut bloquer le démarrage ou proposer une réparation. Il ne transmet pas le résultat et ne vous signale pas automatiquement. La recherche de mises à jour et les services en ligne utilisent séparément le réseau.
 
-Pour les mises à jour, GitHub et ses fournisseurs de diffusion reçoivent votre adresse IP, le fichier demandé, l’heure et des renseignements techniques comme la version du lanceur. Votre navigateur ouvre le site du jeu et les liens externes que vous choisissez. GitHub Pages journalise les adresses IP à des fins de sécurité. Le site du studio héberge ses illustrations, ses polices et ses vidéos sur demande. Il ne contient aucun script distinct de suivi ou d’analyse.
+Votre navigateur ouvre le site du jeu et les liens externes que vous choisissez. GitHub Pages journalise les adresses IP à des fins de sécurité. Le site du studio héberge ses illustrations, ses polices et ses vidéos sur demande. Il ne contient aucun script distinct de suivi ou d’analyse.
 
 Le lanceur conserve dans votre profil Windows un relevé local du jeu, de la version de l’entente, de l’identifiant du contenu, de la langue et de l’heure UTC pour retenir votre décision. Il ne transmet pas ce relevé. Accepter l’entente d’essai ne vaut pas consentement à des usages facultatifs de renseignements.
 
@@ -33,3 +43,4 @@ Questions, accès et plaintes
 Politiques des services
 GitHub · https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 Unity · https://unity.com/legal/privacy-policy
+Cloudflare · https://www.cloudflare.com/privacypolicy/

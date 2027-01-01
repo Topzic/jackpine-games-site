@@ -1,5 +1,5 @@
 Game testing agreement
-JP-1.0 · Jackpine Games · Ontario, Canada
+JP-1.1 · Jackpine Games · Ontario, Canada
 Operator · the developer of the game named in your launcher
 
 Which game does this cover?
@@ -10,10 +10,16 @@ Shark’s Due
 The Windows playtest uses fictional chips. They have no cash value. Do not arrange real-money wagers.
 
 Muskoka Valley
-The public Windows open alpha is for solo play. It does not grant access to private multiplayer sessions.
+This closed Windows alpha is for solo play. It does not grant access to private multiplayer sessions.
 
 Axle & Atlas
 See the privacy notice before using rankings, convoy or voice.
+
+Your invitation
+
+Participation is voluntary and limited to invited Windows testers. Keep your invitation, access code and personal launcher file private. Anyone with a copy of the launcher can use its access for that game. Do not share it, even with another tester. Sign out of the invitation page on shared devices.
+
+The launcher asks for your agreement before it checks for updates or installs the game. Access to new downloads and updates can be revoked. Revocation does not remotely erase files or disable previously installed, verified offline play. Your right to use the game still depends on this licence.
 
 Your choice
 

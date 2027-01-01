@@ -1,12 +1,12 @@
 Privacy notice · Muskoka Valley
-JP-1.0 · Jackpine Games · Ontario, Canada
+JP-1.1 · Jackpine Games · Ontario, Canada
 Operator · the developer of the game named in your launcher
 
 Your solo world
 
-Worlds, saves, game settings, launcher configuration and local logs are stored on your PC. This public Windows build is for solo play. It has no multiplayer button, bundled Epic Online Services credentials or automatic multiplayer sign-up. The launcher does not send your worlds, account login or a player ID to GitHub for update checks.
+Worlds, saves, game settings, launcher configuration and local logs are stored on your PC. This Windows build for invited testers is for solo play. It has no multiplayer button, bundled Epic Online Services credentials or automatic multiplayer sign-up. The launcher does not send your worlds, account login or a player ID for update checks.
 
-You can play an installed local world offline. This notice covers the public build. Separately configured or older multiplayer versions have different connections and participants.
+You can play an installed local world offline. Separately configured or older multiplayer versions have different connections and participants.
 
 Unity diagnostics
 
@@ -14,11 +14,21 @@ The current project enables Unity Engine Diagnostics. Depending on the shipped b
 
 Opening the wiki uses your browser. The independent wiki can remember saved articles and spoiler settings on your device. Clearing its site data may remove those choices.
 
+Invitations and downloads
+
+The invitation service runs on Cloudflare. When you enter the code, the service checks it over HTTPS and uses a session cookie to let you choose a launcher. Keep the code out of links. The service sends it in the form, never in the URL. Cloudflare can process your IP address, request time, requested resource and browser or launcher details to deliver files, protect the service and limit repeated attempts. This processing starts before you decide whether to accept the game terms.
+
+Each launcher file contains a different random access token for one game. This needs no name, account or device ID. After you agree locally, the launcher sends the token in a protected HTTPS request header for installation and update requests. It does not need the invitation code again. Requests using the same token can be linked. This is separate from player IDs used by game services.
+
+To verify or revoke access, the service keeps a one-way digest of the token, the game, creation time and a reference number. It does not keep the original token in that record. These records may remain while needed to manage access and prevent abuse. Cloudflare may retain network and security data under its own policies.
+
+Keep your launcher private. Anyone who copies it can use its access. Signing out ends your browser session. It does not revoke a downloaded launcher. If you lose or share a copy, contact the developer about revocation without sending the code or file. Revoking a token stops new installs and updates through that copy. It does not erase local saves or stop verified offline play.
+
 Launcher and websites
 
 Before Play, the launcher checks game files locally against signed release information. If a file differs, it may block Play or offer repair. It does not send the result or automatically flag you. Checking for updates and using online services are separate network activities.
 
-For updates, GitHub and its content delivery providers receive your IP address, the requested file, time and technical details such as launcher version. Your browser opens the game site and any external links you choose. GitHub Pages logs IP addresses for security. The studio site hosts its own artwork, fonts and on-demand video. It has no separate tracking or analytics scripts.
+Your browser opens the game site and any external links you choose. GitHub Pages logs IP addresses for security. The studio site hosts its own artwork, fonts and on-demand video. It has no separate tracking or analytics scripts.
 
 The launcher keeps a local record in your Windows profile of the game, agreement version, content identifier, language and time in UTC. It uses this to remember your decision. The launcher does not upload that record. Agreeing to the test terms does not give permission for optional data uses.
 
@@ -33,3 +43,4 @@ Email Ian_Cunningham@live.com to ask what is held, request access or correction,
 Service policies
 GitHub · https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 Unity · https://unity.com/legal/privacy-policy
+Cloudflare · https://www.cloudflare.com/privacypolicy/

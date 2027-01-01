@@ -1,5 +1,5 @@
 Entente de mise à l’essai d’un jeu
-JP-1.0 · Jackpine Games · Ontario, Canada
+JP-1.1 · Jackpine Games · Ontario, Canada
 Exploitant · la personne qui développe le jeu indiqué dans votre lanceur
 
 Quel jeu est visé?
@@ -10,10 +10,16 @@ Shark’s Due
 La version d’essai pour Windows utilise des jetons fictifs sans valeur monétaire. N’organisez pas de paris en argent réel.
 
 Muskoka Valley
-La version alpha ouverte au public sur Windows se joue en solo. Elle ne donne pas accès aux parties multijoueurs privées.
+Cette version alpha fermée pour Windows se joue en solo. Elle ne donne pas accès aux parties multijoueurs privées.
 
 Axle & Atlas
 Consultez l’avis de confidentialité avant d’utiliser les classements, le mode convoi ou le clavardage vocal.
+
+Votre invitation
+
+La participation est volontaire et réservée aux personnes invitées à tester le jeu sous Windows. Gardez confidentiels votre invitation, votre code et votre lanceur personnel. Quiconque en possède une copie peut utiliser son accès à ce jeu. Ne partagez pas le lanceur, même avec une autre personne invitée. Fermez votre session sur le portail si vous partagez un appareil.
+
+Le lanceur vous demande d’accepter l’entente avant de vérifier les mises à jour ou d’installer le jeu. L’accès aux nouveaux téléchargements et aux mises à jour peut être révoqué. La révocation n’efface aucun fichier à distance et ne désactive pas le jeu hors ligne déjà installé et vérifié. Votre droit d’utiliser le jeu dépend toujours de cette licence.
 
 Votre choix
 
